@@ -8,7 +8,8 @@
     @vite("resources/css/app.css")
 </head>
 <body>
-<div class="bg-gray-300 w-full ">
+<div class="bg-blue-900 w-full ">
+    {{-- <livewire:book-list/> --}}
     <livewire:book-list/>
 </div>
 </body>

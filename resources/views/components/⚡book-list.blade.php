@@ -5,22 +5,7 @@ use Livewire\Component;
 new class extends Component
 {
     //
-    public $name = "Monia";
-    public $Date = 0;
-    public $greething = "";
-    public function mount(){
-        date_default_timezone_set("asia/kabul");
-        $this->date = date("H");
-        if($this->Date>=18){
-            $this->greething = "Good Evening";
-        }
-        elseif ($this->Date>=12) {
-            $this->greething = "Good Afternoon";
-        }
-        else{
-            $this->greething = "Good Morning";
-        }
-    }
+
 };
 ?>
 
